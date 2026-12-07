@@ -4,7 +4,7 @@
 # this file only names it.
 #---------------------------------------------------------------------------------
 APP_TITLE    := Angry Birds Star Wars
-APP_AUTHOR   := aks796 / Rovio Entertainment
+APP_AUTHOR   := aks796, Rovio Entertainment
 APP_VERSION  := 1.0.0
 TARGET       := abstarwars_nx
 PORT_PAYLOAD := abstarwars_nx

@@ -116,6 +116,8 @@ and down leave it. A level's tutorials and the comics go on with **A**.
 * [mesa32](https://github.com/aks796/mesa32), Mesa and libdrm_nouveau: its
   `lib/` and `include/` copied into `portlibs32/`
 
+libnx32 and mesa32 have prebuilt releases, which work as well as building them.
+
 Compile the 32-bit program (`abstarwars_nx.nsp`) and the launcher
 (`launcher/abstarwars_nx.nro`, which carries the program in its RomFS):
 
@@ -169,6 +171,7 @@ sd:/switch/abstarwars_nx/
 ├── abstarwars_nx.nro
 ├── game.apk
 ├── config.ini
+├── pointer.cfg
 ├── libAngryBirdsStarWars.so
 ├── classes.txt
 ├── ring_outlines.bin
@@ -180,7 +183,8 @@ sd:/switch/abstarwars_nx/
 Settings live in `config.ini`, which is written on the first launch and
 explains each option in place. Saves live in `data/files/`. The shape of the
 highlight ring for each button is worked out once and kept in
-`ring_outlines.bin`, which can be deleted at any time.
+`ring_outlines.bin`, which can be deleted at any time. Files in a `mods/`
+folder replace the APK's `assets/` files of the same path.
 
 ---
 
@@ -213,6 +217,16 @@ derives from the open-source Switch loader work by Andy Nguyen
 Switch port of Angry Birds Reloaded.
 
 Built with devkitPro, libnx, Mesa and miniz. See `LICENSE`.
+
+---
+
+## Contributing
+
+Bug reports and tested improvements are welcome. Include the build number,
+steps to reproduce, and `debug.log`, `config.ini` and, if the game closed by
+itself, `crash.log` from the game folder. For a problem with the controls,
+set `log_lua = true` in `config.ini` first: the log then records each button
+move and screen.
 
 ---
 
